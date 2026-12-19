@@ -1,4 +1,4 @@
-
+import { isDemoMode } from "@/constants/demoMode";
 import {
   createContext,
   useContext,
@@ -35,7 +35,7 @@ export function AuthProvider({
   const queryClient = useQueryClient();
 
   const loginPreview = () => {
-    if (!import.meta.env.DEV) return;
+    if (!isDemoMode) return;
 
     setUser({
       id: "demo-admin",

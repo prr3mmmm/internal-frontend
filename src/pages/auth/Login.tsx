@@ -1,3 +1,4 @@
+import { isDemoMode } from "@/constants/demoMode";
 import { useAuth } from "@/context/AuthContext";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
@@ -31,7 +32,7 @@ export default function Login() {
       <Button type="submit" className="h-12 w-full bg-[#6B0F1A] text-white hover:bg-[#31081F]">Sign in</Button>
     </form>
 
-{import.meta.env.DEV && (
+{isDemoMode && (
   <Button
     type="button"
     variant="outline"
